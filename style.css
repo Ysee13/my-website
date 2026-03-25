@@ -1,0 +1,72 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+}
+
+/* BANNIÈRE */
+.banner {
+  background-image: url("coldplay-banner.jpg");
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.banner-content {
+  text-align: center;
+  color: green;
+  background-color: rgba(0, 0, 0, 0.4);
+  padding: 30px;
+  border-radius: 10px;
+}
+
+.banner h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+/* BOUTON */
+.btn {
+  background-color: #6c63ff;
+  color: white;
+  padding: 12px 20px;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.btn:hover {
+  background-color: #574fd6;
+}
+
+/* SECTION CONCERTS */
+.container {
+  width: 80%;
+  margin: 40px auto;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.concert {
+  background: pink;
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 6px;
+  text-align: center;
+}
+
+.concert a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+
+.concert:hover {
+  background-color: #eaeaea;
+}
